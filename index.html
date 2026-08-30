@@ -9,26 +9,26 @@
   <header>
     <h1>Northwind Parks</h1>
     <!-- VIOLATION 1: image-alt -->
-    <img src="logo.png" class="logo">
+    <img src="logo.png" class="logo" alt="Northwind Parks">
   </header>
 
   <main>
     <h2>Trail conditions</h2>
     <!-- VIOLATION 2: color-contrast -->
-    <p class="muted">Updated hourly by park rangers.</p>
+    <p class="muted" style="color: #757575;">Updated hourly by park rangers.</p>
 
     <!-- VIOLATION 3: image-alt (linked image, no accessible name) -->
-    <a href="/map"><img src="map-thumb.png"></a>
+    <a href="/map" aria-label="Map of Northwind Parks"><img src="map-thumb.png" alt="Map of Northwind Parks"></a>
 
     <form>
       <!-- VIOLATION 4: label -->
-      <input type="email" id="notify">
+      <input type="email" id="notify" aria-label="Email address">
       <!-- VIOLATION 5: button-name -->
       <button type="submit" class="icon-btn"></button>
     </form>
 
     <!-- VIOLATION 6: link-name -->
-    <a href="/closures" class="chevron"></a>
+    <a href="/closures" class="chevron" aria-label="View closures"></a>
   </main>
 </body>
 </html>
